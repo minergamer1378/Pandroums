@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<index>
+  <info>
+    <name>Pandroums</name>
+    <description>Homebrew Pandroums race with Grey and Red subraces.</description>
+    <author>Pandroums homebrew conversion</author>
+    <update version="1.0">
+      <file name="pandroums.index" url="https://YOUR-HOST/pandroums.index" />
+    </update>
+  </info>
+  <files>
+    <!-- Replace this URL with the direct HTTPS URL of pandroums.xml after hosting it. -->
+    <file name="pandroums.xml" url="https://YOUR-HOST/pandroums.xml" />
+  </files>
+</index>

@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<elements>
+  <info>
+    <name>Pandroums</name>
+    <description>Pandroums homebrew race, transcribed from the supplied D&amp;D Wiki text.</description>
+    <author>Homebrew conversion</author>
+    <update version="1.0">
+      <file name="pandroums.index" url="https://YOUR-HOST/pandroums.index" />
+    </update>
+  </info>
+
+  <element name="Pandroums" type="Race" source="Pandroums (Homebrew)" id="ID_RACE_PANDROUMS">
+    <description>
+      <p>Pandroumsi are ursine beings resembling anthropomorphic pandas. Grey pandroumsi are generally tall and broad, while red pandroumsi are smaller, leaner, and more nimble.</p>
+      <p><span class="feature">Ability Score Increase.</span> Your Charisma score increases by 1.<br/>
+      <span class="feature">Age.</span> Pandroumsi become adults at around 15 years and usually live to about 130 years.<br/>
+      <span class="feature">Alignment.</span> Many pandroumsi tend toward a lawful alignment, judging others while being neutral.<br/>
+      <span class="feature">Size.</span> Your size depends on your subrace.<br/>
+      <span class="feature">Speed.</span> Your base walking speed is 30 feet.<br/>
+      <span class="feature">Mountain Acclimated.</span> You are acclimated to high altitude, including elevations above 20,000 feet. You are also naturally adapted to cold climates, as described in chapter 5 of the Dungeon Master's Guide.<br/>
+      <span class="feature">Thick Fur.</span> You are resistant to cold damage.<br/>
+      <span class="feature">Languages.</span> You can read, speak, and write Common. You can read and write Draconic and speak High Shou.<br/>
+      <span class="feature">Subrace.</span> Choose either the grey or red subrace.</p>
+    </description>
+    <sheet display="false" />
+    <setters>
+      <set name="height" modifier="2d10">5'2"</set>
+      <set name="weight" modifier="2d6">160 lb.</set>
+    </setters>
+    <rules>
+      <stat name="charisma" value="1" />
+      <stat name="innate speed" value="30" bonus="base" />
+      <grant type="Language" id="ID_LANGUAGE_COMMON" />
+      <grant type="Language" id="ID_LANGUAGE_DRACONIC" />
+      <grant type="Racial Trait" id="ID_RACIAL_TRAIT_PANDROUMS_MOUNTAIN_ACCLIMATED" />
+      <grant type="Racial Trait" id="ID_RACIAL_TRAIT_PANDROUMS_THICK_FUR" />
+      <grant type="Racial Trait" id="ID_RACIAL_TRAIT_PANDROUMS_SUBRACE" />
+    </rules>
+  </element>
+
+  <element name="Mountain Acclimated" type="Racial Trait" source="Pandroums (Homebrew)" id="ID_RACIAL_TRAIT_PANDROUMS_MOUNTAIN_ACCLIMATED">
+    <description><p>You are acclimated to high altitude, including elevations above 20,000 feet. You are also naturally adapted to cold climates, as described in chapter 5 of the Dungeon Master's Guide.</p></description>
+    <sheet><description>You are acclimated to high altitude, including elevations above 20,000 feet, and naturally adapted to cold climates.</description></sheet>
+  </element>
+
+  <element name="Thick Fur" type="Racial Trait" source="Pandroums (Homebrew)" id="ID_RACIAL_TRAIT_PANDROUMS_THICK_FUR">
+    <description><p>You are resistant to cold damage.</p></description>
+    <sheet><description>You are resistant to cold damage.</description></sheet>
+    <rules><grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_COLD" /></rules>
+  </element>
+
+  <element name="Pandroums Subrace" type="Racial Trait" source="Pandroums (Homebrew)" id="ID_RACIAL_TRAIT_PANDROUMS_SUBRACE">
+    <description><p>Choose either the grey or red subrace.</p></description>
+    <sheet display="false" />
+    <rules><select type="Sub Race" name="Pandroums Subrace" supports="Pandroums" /></rules>
+  </element>
+
+  <element name="Red Pandroums" type="Sub Race" source="Pandroums (Homebrew)" id="ID_SUB_RACE_RED_PANDROUMS">
+    <supports>Pandroums</supports>
+    <description>
+      <p>Red pandroumsi are smaller, leaner, and more nimble than their grey cousins.</p>
+      <p><span class="feature">Ability Score Increase.</span> Your Dexterity score increases by 2.<br/>
+      <span class="feature">Size.</span> Your size is Small.<br/>
+      <span class="feature">Tree Climbing.</span> You have a climbing speed of 25 feet.<br/>
+      <span class="feature">Mask of the Wild.</span> You can attempt to hide even when you are only lightly obscured by foliage, heavy rain, falling snow, mist, and other natural phenomena.<br/>
+      <span class="feature">Natural Survivor.</span> You have advantage on Wisdom (Survival) and Wisdom (Nature) checks to forage in forest and mountain environments.</p>
+    </description>
+    <sheet display="false" />
+    <setters>
+      <set name="height" modifier="2d8">2'5"</set>
+      <set name="weight" modifier="1d4">70 lb.</set>
+    </setters>
+    <rules>
+      <stat name="dexterity" value="2" />
+      <grant type="Size" id="ID_SIZE_SMALL" />
+      <grant type="Racial Trait" id="ID_RACIAL_TRAIT_PANDROUMS_TREE_CLIMBING" />
+      <grant type="Racial Trait" id="ID_RACIAL_TRAIT_PANDROUMS_MASK_OF_THE_WILD" />
+      <grant type="Racial Trait" id="ID_RACIAL_TRAIT_PANDROUMS_NATURAL_SURVIVOR" />
+    </rules>
+  </element>
+
+  <element name="Tree Climbing" type="Racial Trait" source="Pandroums (Homebrew)" id="ID_RACIAL_TRAIT_PANDROUMS_TREE_CLIMBING">
+    <description><p>You have a climbing speed of 25 feet.</p></description>
+    <sheet><description>You have a climbing speed of 25 feet.</description></sheet>
+  </element>
+
+  <element name="Mask of the Wild" type="Racial Trait" source="Pandroums (Homebrew)" id="ID_RACIAL_TRAIT_PANDROUMS_MASK_OF_THE_WILD">
+    <description><p>You can attempt to hide even when you are only lightly obscured by foliage, heavy rain, falling snow, mist, and other natural phenomena.</p></description>
+    <sheet><description>You can attempt to hide even when you are only lightly obscured by foliage, heavy rain, falling snow, mist, and other natural phenomena.</description></sheet>
+  </element>
+
+  <element name="Natural Survivor" type="Racial Trait" source="Pandroums (Homebrew)" id="ID_RACIAL_TRAIT_PANDROUMS_NATURAL_SURVIVOR">
+    <description><p>You have advantage on Wisdom (Survival) and Wisdom (Nature) checks to forage in forest and mountain environments.</p></description>
+    <sheet><description>You have advantage on Wisdom (Survival) and Wisdom (Nature) checks to forage in forest and mountain environments.</description></sheet>
+  </element>
+
+  <element name="Grey Pandroums" type="Sub Race" source="Pandroums (Homebrew)" id="ID_SUB_RACE_GREY_PANDROUMS">
+    <supports>Pandroums</supports>
+    <description>
+      <p>Grey pandroumsi are generally tall and broad, and are known for their ability to control the energy within their bodies, called chi.</p>
+      <p><span class="feature">Ability Score Increase.</span> Your Constitution score increases by 2.<br/>
+      <span class="feature">Size.</span> Your size is Medium.<br/>
+      <span class="feature">Martial Chi Art.</span> As an action, you can make a special unarmed strike against a creature within 5 feet of you. On a hit, you deal 1d6 force damage and the target is pushed 5 feet away from you. The damage increases to 2d6 at 5th level and 4d6 at 11th level. You must finish a short or long rest before using this trait again.<br/>
+      <span class="feature">Enduring.</span> Your hit point maximum increases by 1, and it increases by 1 every time you gain a level.<br/>
+      <span class="feature">Healers.</span> You are proficient in the Medicine skill.</p>
+    </description>
+    <sheet display="false" />
+    <setters>
+      <set name="height" modifier="2d10">5'2"</set>
+      <set name="weight" modifier="2d6">160 lb.</set>
+    </setters>
+    <rules>
+      <stat name="constitution" value="2" />
+      <grant type="Size" id="ID_SIZE_MEDIUM" />
+      <grant type="Racial Trait" id="ID_RACIAL_TRAIT_PANDROUMS_MARTIAL_CHI_ART" />
+      <grant type="Racial Trait" id="ID_RACIAL_TRAIT_PANDROUMS_ENDURING" />
+      <grant type="Racial Trait" id="ID_RACIAL_TRAIT_PANDROUMS_HEALERS" />
+    </rules>
+  </element>
+
+  <element name="Martial Chi Art" type="Racial Trait" source="Pandroums (Homebrew)" id="ID_RACIAL_TRAIT_PANDROUMS_MARTIAL_CHI_ART">
+    <description><p>As an action, you can make a special unarmed strike against a creature within 5 feet of you. On a hit, you deal 1d6 force damage and the target is pushed 5 feet away from you. The damage increases to 2d6 at 5th level and 4d6 at 11th level. You must finish a short or long rest before using this trait again.</p></description>
+    <sheet><description>Action; one creature within 5 feet. On a hit: 1d6 force damage and push the target 5 feet. Damage increases to 2d6 at 5th level and 4d6 at 11th level. Recharges after a short or long rest.</description></sheet>
+  </element>
+
+  <element name="Enduring" type="Racial Trait" source="Pandroums (Homebrew)" id="ID_RACIAL_TRAIT_PANDROUMS_ENDURING">
+    <description><p>Your hit point maximum increases by 1, and it increases by 1 every time you gain a level.</p></description>
+    <sheet><description>Your hit point maximum increases by 1, and it increases by 1 every time you gain a level.</description></sheet>
+  </element>
+
+  <element name="Healers" type="Racial Trait" source="Pandroums (Homebrew)" id="ID_RACIAL_TRAIT_PANDROUMS_HEALERS">
+    <description><p>You are proficient in the Medicine skill.</p></description>
+    <sheet><description>You are proficient in the Medicine skill.</description></sheet>
+    <rules><grant type="Proficiency" id="ID_PROFICIENCY_SKILL_MEDICINE" /></rules>
+  </element>
+</elements>
