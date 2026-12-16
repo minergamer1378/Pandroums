@@ -10,6 +10,6 @@
   </info>
   <files>
     <!-- Replace this URL with the direct HTTPS URL of pandroums.xml after hosting it. -->
-    <file name="pandroums.xml" url="https://YOUR-HOST/pandroums.xml" />
+    <file name="pandroums.xml" url="https://raw.githubusercontent.com/minergamer1378/Pandroums/refs/heads/main/pandroums.xml" />
   </files>
 </index>
