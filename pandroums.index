@@ -5,7 +5,7 @@
     <description>Homebrew Pandroums race with Grey and Red subraces.</description>
     <author>Pandroums homebrew conversion</author>
     <update version="1.0">
-      <file name="pandroums.index" url="https://YOUR-HOST/pandroums.index" />
+      <file name="pandroums.index" url="https://raw.githubusercontent.com/minergamer1378/Pandroums/refs/heads/main/pandroums.index" />
     </update>
   </info>
   <files>
